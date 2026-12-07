@@ -1,0 +1,11 @@
+{
+  "slug": "vinland_viking",
+  "story": "story_vinland.py",
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "duration_s": 35.0,
+  "total_frames": 1050,
+  "eevee_samples": 16,
+  "audio_target_lufs": -14.0
+}

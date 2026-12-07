@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.blend1
+*.blend2
+out/
+tools/blender/
+.asset_cache/
+temp_frames/
+audio/stem_*.wav
